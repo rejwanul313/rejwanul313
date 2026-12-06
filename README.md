@@ -52,9 +52,9 @@ Frontend and full-stack developer with over 5 years of software engineering expe
 ## Selected Projects
 
 - [DoctorTracker](https://github.com/rejwanul313/DoctorTracker-frontend): doctor visit tracking application (frontend, backend, client and server repositories)
-- [cosmetics-nextjs-express](https://github.com/rejwanul313/cosmetics-nextjs-express): e-commerce site with Next.js and Express
-- [mazharul-ecommerce](https://github.com/rejwanul313/mazharul-ecommerce): e-commerce application
-- [housecall-bookvisit](https://github.com/rejwanul313/housecall-bookvisit): visit booking application
+- **cosmetics-nextjs-express**: e-commerce site with Next.js and Express
+- **mazharul-ecommerce**: e-commerce application
+- **housecall-bookvisit**: visit booking application
 
 ## Education
 
