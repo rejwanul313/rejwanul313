@@ -1,21 +1,20 @@
 # Md Rejwanul Hoque
 
-**Frontend and Full Stack Developer | React, TypeScript, Java, Spring Boot**
-
-Dhaka, Bangladesh · Email: rejwanulse@gmail.com · LinkedIn: [linkedin.com/in/rejwanul7](https://www.linkedin.com/in/rejwanul7)
+**Software Engineer | IAM (Identity and Access Management) | Java, Spring Boot | React, TypeScript**
+Dhaka, Bangladesh · Email: rejwanul313@diu.edu.bd · LinkedIn: [linkedin.com/in/rejwanul7](https://www.linkedin.com/in/rejwanul7)
 
 ## Summary
 
-Frontend and full-stack developer with over 5 years of software engineering experience, currently seeking frontend or full-stack developer roles. I build responsive web applications with React, Redux, TypeScript and Material UI, and the REST APIs behind them with Java and Spring Boot. My work includes healthcare management, HRM and inventory systems used in production, with deployment, QA collaboration and client-facing delivery. I also bring hands-on experience in secure authentication and identity management (OAuth 2.0, OpenID Connect, SAML, Keycloak, ForgeRock, Ping Identity), which helps me build secure applications.
+IAM and full-stack engineer with over 5 years of experience building secure, scalable identity and access management solutions. I work with Java and Spring Boot, MySQL and SQL Server, and have hands-on experience with Ping Identity (PingOne DaVinci, MFA, Risk, PingFederate, PingDirectory), the ForgeRock suite (AM, IDM, DS, Journeys) and Keycloak. I also build responsive full-stack applications with React, Redux and TypeScript.
 
 ## Technical Skills
 
-- **Backend:** Java 21, Spring Boot 3, Spring Framework, Microservices, WebFlux, REST APIs, gRPC, Apache Kafka
+- **Identity and Access Management:** Ping Identity (PingFederate, PingDirectory, PingOne MFA, Risk, DaVinci), ForgeRock (AM, IDM, DS, Journeys), Keycloak
+- **Protocols and Standards:** SAML 2.0, OAuth 2.0, OpenID Connect (OIDC), SCIM, LDAP, JWT, JWE, JWS
 - **Frontend:** ReactJS, Redux, TypeScript, JavaScript, Material UI, Bootstrap, Chart.js
+- **Backend:** Java 21, Spring Boot 3, Spring Framework, Microservices, WebFlux, REST APIs, gRPC, Apache Kafka
 - **Databases:** PostgreSQL, MySQL, SQL Server, Redis
 - **Tools:** Docker, Git
-- **Identity and Access Management (additional):** Ping Identity (PingFederate, PingDirectory, PingOne MFA, Risk, DaVinci), ForgeRock (AM, IDM, DS, Journeys), Keycloak
-- **Protocols and Standards:** SAML 2.0, OAuth 2.0, OpenID Connect (OIDC), SCIM, LDAP, JWT, JWE, JWS
 
 ## Professional Experience
 
@@ -61,4 +60,4 @@ Frontend and full-stack developer with over 5 years of software engineering expe
 
 ## Contact
 
-Email: rejwanulse@gmail.com · LinkedIn: [linkedin.com/in/rejwanul7](https://www.linkedin.com/in/rejwanul7)
+Email: rejwanul313@diu.edu.bd · LinkedIn: [linkedin.com/in/rejwanul7](https://www.linkedin.com/in/rejwanul7)
