@@ -14,12 +14,13 @@ Frontend and full-stack developer with over 5 years of software engineering expe
 - **Backend:** Java 21, Spring Boot 3, Spring Framework, Microservices, WebFlux, REST APIs, gRPC, Apache Kafka
 - **Databases:** PostgreSQL, MySQL, SQL Server, Redis
 - **Tools:** Docker, Git
+- **Currently learning:** Python for AI model integration, including LLM APIs and Retrieval-Augmented Generation (RAG) applications
 - **Identity and Access Management (additional):** Ping Identity (PingFederate, PingDirectory, PingOne MFA, Risk, DaVinci), ForgeRock (AM, IDM, DS, Journeys), Keycloak
 - **Protocols and Standards:** SAML 2.0, OAuth 2.0, OpenID Connect (OIDC), SCIM, LDAP, JWT, JWE, JWS
 
 ## Professional Experience
 
-### IAM and Full Stack Engineer | K53 Technology Solution | Dhaka | Sep 2024 - Present
+### IAM and Full Stack Engineer | K53 Technology Solution | Dhaka | Sep 2024 - Nov 2026
 - Implemented core IAM protocols: SAML 2.0, OAuth 2.0, OpenID Connect, LDAP, SCIM and REST APIs, JWT, JWE and JWS
 - Configured and managed Keycloak for SSO, identity brokering, and realm, client and role management
 - Worked with the ForgeRock suite: Access Management, Identity Management and Directory Services
